@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "Securin - Recipe API",
+    "_postman_id": "b7c0f6a3-5f1e-4f0c-8f6a-1234567890ab",
+    "description": "API tests for Securin assignment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Recipes (page 1, limit 10)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/recipes?page=1&limit=10",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "recipes"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "limit",
+              "value": "10"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Search Recipes (title=pie, rating>=4.5, calories<=400)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/recipes/search?title=pie&rating=>=4.5&calories=<=400",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "recipes",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "title",
+              "value": "pie"
+            },
+            {
+              "key": "rating",
+              "value": ">=4.5"
+            },
+            {
+              "key": "calories",
+              "value": "<=400"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
